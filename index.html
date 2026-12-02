@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>UK 3D Plates by Usman Khan — Car &amp; Bike Number Plates, Quetta</title>
+  <link rel="icon" type="image/png" href="android-chrome-192x192.png">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow+Semi+Condensed:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="hd">
+    <div class="brand">
+      <img class="logo-img" src="android-chrome-192x192.png" alt="UK 3D Plates Logo">
+      <div>
+        <div class="bn">UK 3D PLATES</div>
+        <div class="bs">BY USMAN KHAN · QUETTA, PAKISTAN</div>
+      </div>
+    </div>
+    <nav class="l">
+      <a data-t="workshop">Workshop</a>
+      <a data-t="catalog">Designs</a>
+      <a data-t="order">Order Now</a>
+      <a data-t="database">Orders DB</a>
+    </nav>
+    <button class="pill l" id="cb">Order Bag <span class="badge" id="bd">0</span></button>
+    <button class="btn btn-gold l" data-t="order">Place Order</button>
+  </header>
+
+  <div id="ct"></div>
+
+  <main>
+    <div id="hero">
+      <div id="stage">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <canvas id="cd0"></canvas>
+        <canvas id="cr"></canvas>
+        <div id="items"></div>
+        <div id="shade"></div>
+
+        <div id="idx"><i></i><b id="ap">IDL-676</b></div>
+
+        <div id="copy">
+          <div class="ix l sw" id="ixs">
+            <span id="in">01</span><u><i id="bar"></i></u><span id="tot">10</span>
+          </div>
+          <div class="tm"><h1 id="ti"></h1></div>
+          <div class="sub l sw" id="sb"></div>
+          <p id="cd" class="sw"></p>
+          <div class="chips sw" id="ch"></div>
+          <div class="buy sw" id="by">
+            <button class="btn btn-gold l" id="vb">Customize &amp; Add →</button>
+            <button class="btn btn-ghost l" id="vb2">Go to Order Form</button>
+          </div>
+        </div>
+
+        <div id="dots"></div>
+        <div id="hint" class="l">⟷ Scroll or drag to browse all plate designs</div>
+      </div>
+    </div>
+
+    <div id="pl">CUSTOMIZE PLATE</div>
+
+    <section id="workshop" class="rv">
+      <div>
+        <div class="l" style="color:var(--gold)">UK 3D Plates · By Usman Khan</div>
+        <h2>Drive in Style.<br>Built to Last.</h2>
+        <p style="color:#cfd5e0;max-width:48ch">
+          Custom 3D embossed car and motorbike number plates crafted in Quetta, Pakistan with weatherproof raised lettering, crisp provincial emblems, and fast nationwide delivery.
+        </p>
+        <div class="feature-pills">
+          <div class="fp">
+            <b>Premium 3D Finish</b>
+            <span>Crisp raised embossed lettering with clean borders</span>
+          </div>
+          <div class="fp">
+            <b>Car &amp; Bike Plates</b>
+            <span>Available as front &amp; rear pairs or single custom plates</span>
+          </div>
+          <div class="fp">
+            <b>All Provinces</b>
+            <span>Balochistan Quetta, ICT Islamabad, Punjab ET&amp;NC &amp; Sindh Ajrak</span>
+          </div>
+          <div class="fp">
+            <b>WhatsApp Direct</b>
+            <span>Order online or message Usman Khan on 0337-1210008</span>
+          </div>
+        </div>
+      </div>
+      <div class="banner-showcase">
+        <img src="WhatsApp%20Image%202026-11-30%20at%205.43.19%20AM.jpeg" alt="UK 3D Plates by Usman Khan">
+        <div class="banner-caption">
+          <span><strong>Quetta, Pakistan</strong> · Your Trust, Our Pride</span>
+          <span>WhatsApp: <strong>03371210008</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="rv">
+      <div class="l" style="color:var(--gold)">Plate Gallery</div>
+      <h2>Pick Your<br>Number Plate Style</h2>
+      <p style="color:var(--mute);max-width:52ch">Click any plate style below to preview gallery angles, type your registration number, and add it to your order.</p>
+      <div class="cols" id="cols"></div>
+    </section>
+
+    <section id="order" class="rv">
+      <div class="l" style="color:var(--gold)">Ordering System</div>
+      <h2>Place Your<br>Plate Order</h2>
+      <div class="order-grid">
+        <div class="panel-card">
+          <div class="l" style="color:var(--blue2)">1. Order Bag &amp; Quick Plate Builder</div>
+          <div class="bag-list" id="bagList"></div>
+
+          <div class="quick-builder">
+            <div class="l" style="color:var(--mute)">Add a Plate Directly</div>
+            <label>
+              Plate Design
+              <select id="qbPlate"></select>
+            </label>
+            <div class="two-col">
+              <label>
+                Registration Number
+                <input id="qbNumber" maxlength="14" placeholder="e.g. QA-9999">
+              </label>
+              <label>
+                Quantity
+                <input id="qbQty" type="number" min="1" max="20" value="1">
+              </label>
+            </div>
+            <div class="two-col">
+              <label>
+                Vehicle Type
+                <select id="qbVehicle">
+                  <option value="Car">Car</option>
+                  <option value="Motorbike">Motorbike</option>
+                  <option value="Car + Bike Combo">Car + Bike Combo</option>
+                </select>
+              </label>
+              <label>
+                Plate Set
+                <select id="qbPack">
+                  <option value="Front &amp; Rear Pair">Front &amp; Rear Pair</option>
+                  <option value="Single Plate">Single Plate</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              3D Finish
+              <select id="qbFinish">
+                <option value="3D Embossed Gloss">3D Embossed Gloss</option>
+                <option value="3D Embossed Matte">3D Embossed Matte</option>
+                <option value="Reflective Standard">Reflective Standard</option>
+              </select>
+            </label>
+            <div class="live-plate" id="qbPreview">
+              <div class="lp-top">BALOCHISTAN · QUETTA</div>
+              <div class="lp-num">QA-9999</div>
+              <div class="lp-sub">CAR · FRONT &amp; REAR PAIR</div>
+            </div>
+            <button type="button" class="btn btn-ghost l" id="qbAdd">+ Add This Plate to Bag</button>
+          </div>
+        </div>
+
+        <div class="panel-card" style="position:relative">
+          <div class="l" style="color:var(--blue2);margin-bottom:14px">2. Customer &amp; Delivery Details</div>
+          <form id="orderForm">
+            <div class="two-col">
+              <label>
+                Full Name
+                <input id="custName" required placeholder="e.g. Usman Khan">
+              </label>
+              <label>
+                Phone / WhatsApp
+                <input id="custPhone" required placeholder="e.g. 0337-1210008">
+              </label>
+            </div>
+            <label>
+              City
+              <select id="custCity" required>
+                <option value="Quetta">Quetta</option>
+                <option value="Islamabad">Islamabad</option>
+                <option value="Lahore">Lahore</option>
+                <option value="Karachi">Karachi</option>
+                <option value="Rawalpindi">Rawalpindi</option>
+                <option value="Peshawar">Peshawar</option>
+                <option value="Multan">Multan</option>
+                <option value="Faisalabad">Faisalabad</option>
+                <option value="Other City (Pakistan)">Other City (Pakistan)</option>
+              </select>
+            </label>
+            <label>
+              Delivery Address
+              <input id="custAddr" required placeholder="House / Street / Area">
+            </label>
+            <label>
+              Order Notes (Optional)
+              <textarea id="custNotes" rows="2" placeholder="Any special border or delivery instruction"></textarea>
+            </label>
+            <button type="submit" class="btn btn-gold l" id="submitOrder" style="padding:15px">Confirm &amp; Save Order</button>
+          </form>
+
+          <div id="ok">
+            <svg width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2" style="margin:auto">
+              <path d="M5 12.5l4.5 4.5L19 7.5"/>
+            </svg>
+            <h3 style="font-size:40px">Order Saved</h3>
+            <p style="color:var(--gold);font:700 22px 'Barlow Condensed',sans-serif;letter-spacing:.1em" id="okId">UK3D-1003</p>
+            <p id="okSummary" style="color:var(--mute);font-size:14px"></p>
+            <div class="ok-actions">
+              <a class="btn btn-wa l" id="waBtn" target="_blank" rel="noopener" href="#">Send on WhatsApp</a>
+              <button type="button" class="btn btn-ghost l" id="newOrderBtn">Place Another Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="database" class="rv">
+      <div class="db-header">
+        <div>
+          <div class="l" style="color:var(--gold)">Orders Database</div>
+          <h2 style="margin-bottom:8px">Order Tracker &amp; DB</h2>
+          <p style="color:var(--mute)">All submitted orders are saved in the website database. Search, update status, or export records anytime.</p>
+        </div>
+        <div class="db-mode-pill" id="dbMode">Initializing Database...</div>
+      </div>
+
+      <div class="db-stats">
+        <div class="stat-box"><b id="statTotal">0</b><span>Total Orders</span></div>
+        <div class="stat-box"><b id="statPending">0</b><span>Pending</span></div>
+        <div class="stat-box"><b id="statProd">0</b><span>In Production</span></div>
+        <div class="stat-box"><b id="statDone">0</b><span>Ready / Dispatched</span></div>
+      </div>
+
+      <div class="db-toolbar">
+        <input id="dbSearch" placeholder="Search by Order ID, customer name, phone, city, or plate number...">
+        <select id="dbFilter">
+          <option value="ALL">All Statuses</option>
+          <option value="Pending">Pending</option>
+          <option value="In Production">In Production</option>
+          <option value="Ready">Ready</option>
+          <option value="Dispatched">Dispatched</option>
+          <option value="Completed">Completed</option>
+        </select>
+        <button type="button" class="btn btn-ghost l" id="exportJsonBtn">Export JSON</button>
+        <button type="button" class="btn btn-ghost l" id="exportCsvBtn">Export CSV</button>
+        <button type="button" class="btn btn-ghost l" id="resetDbBtn">Reset Demo</button>
+      </div>
+
+      <div class="db-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Delivery</th>
+              <th>Plates Ordered</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="dbBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="big">UK 3D Plates</div>
+    <div class="fr">
+      <span>© 2026 UK 3D Plates by Usman Khan · Quetta, Pakistan</span>
+      <span>WhatsApp Orders: 03371210008 · Car &amp; Bike Number Plates</span>
+    </div>
+  </footer>
+
+  <div id="sc"></div>
+  <aside id="dr">
+    <button id="x" aria-label="Close">✕</button>
+    <div id="db"></div>
+    <div id="df"><button id="add"></button></div>
+  </aside>
+
+  <div id="lb">
+    <div>
+      <img id="lbi" alt="">
+      <p><span id="lbc"></span><span>UK 3D PLATES · QUETTA</span></p>
+    </div>
+  </div>
+
+  <div id="ts"><img id="tsi" alt=""><span id="tst"></span></div>
+
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

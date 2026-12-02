@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "brand": "UK 3D Plates by Usman Khan",
+    "location": "Quetta, Pakistan",
+    "whatsapp": "03371210008",
+    "version": 1
+  },
+  "plates": [
+    {
+      "id": "ict-blue-band",
+      "name": "ICT Islamabad Blue Band",
+      "region": "Islamabad (ICT)",
+      "category": 0,
+      "sampleNo": "IDL-676",
+      "image": "2.jpeg",
+      "gallery": ["2.jpeg", "4.jpeg", "9.jpeg"],
+      "description": "Signature Islamabad Capital Territory 3D embossed plate featuring the royal blue Faisal Mosque side band and national emblem.",
+      "chips": ["3D Embossed", "Faisal Mosque Band", "Car & Bike"],
+      "specs": {
+        "Province": "Islamabad (ICT)",
+        "Style": "Blue Faisal Mosque Strip",
+        "Finish": "3D Raised Gloss Letters",
+        "Base": "Heavy-Duty Aluminum",
+        "Fitment": "Car & Bike Available",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["Weatherproof UV print", "Raised 3D acrylic digits", "Front & rear pair ready"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "balochistan-quetta-pair",
+      "name": "Balochistan Quetta 3D Pair",
+      "region": "Balochistan · Quetta",
+      "category": 2,
+      "sampleNo": "QA-9999",
+      "image": "WhatsApp Image 2026-11-30 at 5.44.14 AM.jpeg",
+      "gallery": ["WhatsApp Image 2026-11-30 at 5.44.14 AM.jpeg", "5.jpeg", "9.jpeg"],
+      "description": "Hand-crafted Quetta Balochistan 3D embossed number plate pair with the official green provincial crest and crisp black raised border.",
+      "chips": ["Quetta Special", "3D Embossed", "Provincial Crest"],
+      "specs": {
+        "Province": "Balochistan (Quetta)",
+        "Style": "White Base + Green Crest",
+        "Finish": "Deep 3D Embossed",
+        "Base": "Rust-Proof Aluminum",
+        "Fitment": "Car & Bike Available",
+        "Delivery": "Quetta Same-Day & Nationwide"
+      },
+      "highlights": ["Authentic Quetta lettering", "Scratch-resistant coating", "Custom registration digits"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "punjab-etnc-pair",
+      "name": "Punjab ET&NC 3D Pair",
+      "region": "Punjab (ET&NC)",
+      "category": 1,
+      "sampleNo": "AXC-328",
+      "image": "WhatsApp Image 2026-11-30 at 5.44.15 AM.jpeg",
+      "gallery": ["WhatsApp Image 2026-11-30 at 5.44.15 AM.jpeg", "10.jpeg", "9.jpeg"],
+      "description": "Clean Punjab Excise, Taxation & Narcotics Control style 3D plate pair with crisp embossed digits and official corner insignia.",
+      "chips": ["Punjab ET&NC", "3D Raised", "Twin Pair"],
+      "specs": {
+        "Province": "Punjab",
+        "Style": "ET&NC Standard White",
+        "Finish": "3D Embossed Matte/Gloss",
+        "Base": "Reinforced Alloy",
+        "Fitment": "Car & Bike Available",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["High-contrast black digits", "Clean stamped rim", "Long-lasting 3D finish"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "sindh-ajrak-white",
+      "name": "Sindh Ajrak White Edition",
+      "region": "Sindh",
+      "category": 1,
+      "sampleNo": "AFR-2024",
+      "image": "6.jpeg",
+      "gallery": ["6.jpeg", "7.jpeg", "8.jpeg"],
+      "description": "Iconic white Sindh registration plate crowned with traditional crimson-and-black Ajrak motif and provincial seal for cars and motorcycles.",
+      "chips": ["Ajrak Border", "Car & Bike", "3D Finish"],
+      "specs": {
+        "Province": "Sindh",
+        "Style": "White + Vertical Ajrak",
+        "Finish": "3D Embossed Letters",
+        "Base": "Reflective Aluminum",
+        "Fitment": "Car & Bike Set",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["Traditional Ajrak artwork", "Fade-proof ink", "Available in car & bike format"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "sindh-ajrak-yellow",
+      "name": "Sindh Ajrak Yellow Edition",
+      "region": "Sindh",
+      "category": 1,
+      "sampleNo": "AFR-2024",
+      "image": "7.jpeg",
+      "gallery": ["7.jpeg", "8.jpeg", "6.jpeg"],
+      "description": "High-visibility amber-yellow Sindh Ajrak plate crafted with deep 3D raised lettering and authentic heritage border pattern.",
+      "chips": ["Amber Yellow", "Ajrak Trim", "High Visibility"],
+      "specs": {
+        "Province": "Sindh",
+        "Style": "Yellow + Vertical Ajrak",
+        "Finish": "3D Embossed Gloss",
+        "Base": "Heavy-Duty Aluminum",
+        "Fitment": "Car & Bike Set",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["Vibrant yellow reflective coat", "Sharp 3D shadow depth", "Custom number ready"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "ict-classic-white",
+      "name": "ICT Islamabad Classic",
+      "region": "Islamabad (ICT)",
+      "category": 0,
+      "sampleNo": "LC-594",
+      "image": "4.jpeg",
+      "gallery": ["4.jpeg", "2.jpeg", "9.jpeg"],
+      "description": "Minimalist all-white ICT Islamabad number plate with centered ICT header, crisp embossed registration code, and clean black rim.",
+      "chips": ["Minimal Classic", "ICT Header", "3D Embossed"],
+      "specs": {
+        "Province": "Islamabad (ICT)",
+        "Style": "Clean White Classic",
+        "Finish": "3D Embossed",
+        "Base": "Heavy-Duty Aluminum",
+        "Fitment": "Car & Bike Available",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["Clean timeless layout", "Precision molded border", "Rust & peel resistant"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "balochistan-quetta-studio",
+      "name": "Balochistan Quetta Custom",
+      "region": "Balochistan · Quetta",
+      "category": 2,
+      "sampleNo": "AFR-024",
+      "image": "5.jpeg",
+      "gallery": ["5.jpeg", "WhatsApp Image 2026-11-30 at 5.44.14 AM.jpeg", "9.jpeg"],
+      "description": "Custom Quetta Balochistan single or twin plate featuring the camel-and-mountains provincial seal and bold 3D registration digits.",
+      "chips": ["Quetta Custom", "Center Seal", "Bold Digits"],
+      "specs": {
+        "Province": "Balochistan (Quetta)",
+        "Style": "Classic Quetta Crest",
+        "Finish": "3D Gloss Embossed",
+        "Base": "Aluminum Plate",
+        "Fitment": "Car & Bike Available",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["Bold high-legibility font", "Waterproof sealed finish", "Tailored to your digits"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "sindh-top-ajrak",
+      "name": "Sindh Top-Band Ajrak",
+      "region": "Sindh",
+      "category": 1,
+      "sampleNo": "AFR-024",
+      "image": "8.jpeg",
+      "gallery": ["8.jpeg", "7.jpeg", "6.jpeg"],
+      "description": "Full-width top Ajrak crown design on golden-yellow Sindh plate with centered provincial emblem and bold 3D registration font.",
+      "chips": ["Top Ajrak Crown", "Golden Yellow", "3D Raised"],
+      "specs": {
+        "Province": "Sindh",
+        "Style": "Top Ajrak Band",
+        "Finish": "3D Raised Gloss",
+        "Base": "Aluminum Plate",
+        "Fitment": "Car & Bike Available",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["Full horizontal Ajrak strip", "Crisp embossed rim", "Custom digits supported"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "punjab-etnc-classic",
+      "name": "Punjab ET&NC Single & Pair",
+      "region": "Punjab (ET&NC)",
+      "category": 0,
+      "sampleNo": "AFR-024",
+      "image": "10.jpeg",
+      "gallery": ["10.jpeg", "WhatsApp Image 2026-11-30 at 5.44.15 AM.jpeg", "9.jpeg"],
+      "description": "Precision-cut Punjab ET&NC white plate with official provincial emblem on the top left and razor-sharp 3D raised lettering.",
+      "chips": ["Punjab Excise", "Crisp 3D Font", "Weatherproof"],
+      "specs": {
+        "Province": "Punjab",
+        "Style": "Classic White + Crest",
+        "Finish": "3D Embossed",
+        "Base": "Heavy-Duty Aluminum",
+        "Fitment": "Car & Bike Available",
+        "Delivery": "All Pakistan"
+      },
+      "highlights": ["Precision laser alignment", "Fade-proof black coating", "Fast dispatch"],
+      "status": "Ready to Order"
+    },
+    {
+      "id": "pakistan-custom-collection",
+      "name": "All-Pakistan Custom Lineup",
+      "region": "Nationwide Custom",
+      "category": 2,
+      "sampleNo": "CUSTOM",
+      "image": "9.jpeg",
+      "gallery": ["9.jpeg", "2.jpeg", "WhatsApp Image 2026-11-30 at 5.44.14 AM.jpeg"],
+      "description": "Choose any regional style across Punjab, Sindh, Balochistan, or Islamabad—custom crafted in UK 3D finish for cars and motorbikes.",
+      "chips": ["All Provinces", "Custom Build", "Fleet & Single"],
+      "specs": {
+        "Province": "All Pakistan",
+        "Style": "Multi-Province Selection",
+        "Finish": "UK 3D Premium Finish",
+        "Base": "Aluminum / Acrylic",
+        "Fitment": "Car, Bike & Combo",
+        "Delivery": "Nationwide Courier"
+      },
+      "highlights": ["Mix & match styles", "Built by Usman Khan", "Direct WhatsApp confirmation"],
+      "status": "Ready to Order"
+    }
+  ],
+  "orders": [
+    {
+      "id": "UK3D-1001",
+      "createdAt": "2026-11-30T10:15:00Z",
+      "customerName": "Tariq Mahmood",
+      "phone": "03001234567",
+      "city": "Quetta",
+      "address": "Jinnah Road, Quetta",
+      "notes": "Front & rear pair with clean border",
+      "status": "In Production",
+      "items": [
+        {
+          "plateId": "balochistan-quetta-pair",
+          "plateName": "Balochistan Quetta 3D Pair",
+          "plateNumber": "QA-9999",
+          "vehicleType": "Car",
+          "packType": "Front & Rear Pair",
+          "finish": "3D Embossed Gloss",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "UK3D-1002",
+      "createdAt": "2026-12-01T14:40:00Z",
+      "customerName": "Bilal Ahmed",
+      "phone": "03219876543",
+      "city": "Islamabad",
+      "address": "Sector F-10/3, Islamabad",
+      "notes": "Urgent courier delivery",
+      "status": "Ready",
+      "items": [
+        {
+          "plateId": "ict-blue-band",
+          "plateName": "ICT Islamabad Blue Band",
+          "plateNumber": "IDL-676",
+          "vehicleType": "Car",
+          "packType": "Front & Rear Pair",
+          "finish": "3D Embossed Gloss",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}
